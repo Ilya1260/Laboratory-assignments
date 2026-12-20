@@ -1,0 +1,14 @@
+evidence,present,example
+README,1,README.md
+LICENSE,1,LICENSE.txt
+CHANGES,1,CHANGES.md
+CONTRIBUTING,1,docs/contributing.md
+CODE_OF_CONDUCT,0,
+SECURITY,0,
+CI,1,.github/workflows/lock.yaml
+tests,1,tests/conftest.py
+docs,1,docs/_static/click-icon.svg
+pre-commit,1,.pre-commit-config.yaml
+issue templates,1,.github/ISSUE_TEMPLATE/bug-report.md
+dependabot,0,
+packaging,1,pyproject.toml
